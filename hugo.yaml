@@ -1,0 +1,52 @@
+baseURL: "http://localhost:1313/"
+title: "무선 센서 모니터링 플랫폼"
+languageCode: ko
+defaultContentLanguage: ko
+hasCJKLanguage: true
+
+# Hugo module - Hextra theme
+module:
+  imports:
+    - path: github.com/imfing/hextra
+
+# 상단 메뉴
+menu:
+  main:
+    - name: 문서
+      pageRef: /docs
+      weight: 1
+    - name: 시나리오
+      pageRef: /scenarios
+      weight: 2
+    - name: 업데이트
+      pageRef: /blog
+      weight: 3
+    - name: 검색
+      weight: 4
+      params:
+        type: search
+
+# 사이트 파라미터
+params:
+  navbar:
+    displayTitle: true
+    displayLogo: false
+
+  theme:
+    default: system
+    displayToggle: true
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+
+  footer:
+    displayPoweredBy: false
+
+  page:
+    width: normal
+
+enableGitInfo: false
